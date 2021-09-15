@@ -1,1 +1,1 @@
-Welcome to the journal-entries-BraedenRuff wiki!
+[Python](https://github.com/CS2613-FA2021/journal-entries-BraedenRuff/wiki/Python)
