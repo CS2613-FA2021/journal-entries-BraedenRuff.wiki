@@ -53,6 +53,7 @@ Python supports three types of paradigms
 * Object oriented programming paradigms
 * Procedure Oriented programming paradigms
 * Functional programming paradigms
+
 Object oriented programming means instances of a class can contain data and methods. It also helps with encapsulation and reusability via polymorphism. However, it is slow when compared to other paradigms and sometimes are not suitable. With Python specifically, attributes are always public. Numbers are objects as well, as opposed to being structures in Java.
 
 In Python, classes have an extra parameter in their methods called self, that references the current instance of the class. The constructor for a class in Python is __init__(). 
@@ -75,24 +76,44 @@ Memory management is done by the Python Memory Manager. Everything in Python is 
 
 Python is a high-level language, so generally you don't need to have direct access to memory unless you're interfacing with C applications. Python is pretty good at interfacing with other languages and has an extensive library collection. However, Python is very sluggish. It is around 40 times slower than the equivalent C or C++ program. The AI modules in Python are mostly written in C/C++ for this reason.
 
+
 # References
 https://www.geeksforgeeks.org/constructors-in-python/
+
 https://www.programiz.com/python-programming/methods/built-in/round
+
 https://www.w3schools.com/python/python_casting.asp
+
 https://www.csee.umbc.edu/courses/331/fall10/notes/python/python3.ppt.pdf
+
 https://www.w3schools.com/python/python_user_input.asp
+
 https://www.w3schools.com/python/python_lists.asp
+
 https://www.w3schools.com/python/python_lists_add.asp
+
 https://www.w3schools.com/python/python_lists_remove.asp
+
 https://www.w3schools.com/python/python_for_loops.asp
+
 https://appdividend.com/2019/08/16/null-object-in-python-example-python-null-value-tutorial/
+
 https://realpython.com/python-super/
+
 https://www.reddit.com/r/learnpython/comments/6shpn9/what_are_the_disadvantages_of_not_declaring/
+
 https://rushter.com/blog/python-class-internals/
+
 https://www.geeksforgeeks.org/programming-paradigms-in-python/
+
 https://www.geeksforgeeks.org/python-oops-concepts/
+
 https://www.geeksforgeeks.org/functional-programming-in-python/
+
 https://stackabuse.com/functional-programming-in-python/
+
 https://thepythonguru.com/is-python-a-programming-language-or-scripting-language/
+
 https://nedbatchelder.com/blog/201803/is_python_interpreted_or_compiled_yes.html
+
 https://towardsdatascience.com/memory-management-in-python-6bea0c8aecc9
