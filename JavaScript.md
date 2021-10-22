@@ -176,3 +176,5 @@ https://www.javascripttutorial.net/javascript-pass-by-value/
 https://www.freecodecamp.org/news/compiled-versus-interpreted-languages/
 
 https://blog.greenroots.info/javascript-interpreted-or-compiled-the-debate-is-over
+
+https://felixgerschau.com/javascript-memory-management/
