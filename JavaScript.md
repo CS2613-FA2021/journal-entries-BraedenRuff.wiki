@@ -35,7 +35,7 @@ func_name(parameter, parameter){
 }
 ```
 
-If statements are the same as java, including conditionals. For loops and while loops are the same as java. Arrays you don't need to say the type or size, JavaScript automatically creates the elements and appends. Indexing remains the same
+If statements are the same as java, including conditionals, there is the added functionality of checking types as well as equality with an additional = sign (ex: == vs ===), the three equals signs means it will check types. For loops and while loops are the same as java. Arrays you don't need to say the type or size, JavaScript automatically creates the elements and appends. Indexing remains the same. 
 
 # Data Structures and Libraries
 
@@ -54,9 +54,13 @@ class Car {
 let myCar1 = new Car("Ford", 2012);
 console.log(myCar1.modelYear());
 ```
-The constructor must have the exact name constructor(). It is also important to know that a JavaScript class is NOT an object, it's a template for an object. The primitive values are booleans, null, undefined, number, BigInt, strings, symbols, and the rest are objects. Arrays and dictionaries are a type of object.  
+The constructor must have the exact name constructor(). It is also important to know that a JavaScript class is NOT an object, it's a template for an object. The primitive values are booleans, null, undefined, number, BigInt, strings, symbols, and the rest are objects. Arrays and dictionaries are a type of object. Arrays and dictionaries are classified as objects.
 
-JavaScript is a widely supported language, with popular libraries + frameworks such as jQuery and React. 
+JavaScript is a widely supported language, with popular libraries such as jQuery, React, angular, Bootstrap, and Node JS. 
+
+I used node JS, and it uses the ES6, which is basically a large update to JavaScript. One things it changed was how you import files. To accomplish this, do const FileStuff = require('myFile'); and in the file exporting at the bottom you can do module.exports for classes or just exports.functionName for functions.
+
+There is also not a great way to restrict functions and properties from outside the object. Encapsulation is a bit more difficult on JavaScript I found.
 
 # Supported Paradigms
 
