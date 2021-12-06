@@ -50,7 +50,8 @@ function ave = average(x)
 end
 z = 1:99;
 ave = average(z)
-```https://www.mathworks.com/help/matlab/ref/function.html
+```
+https://www.mathworks.com/help/matlab/ref/function.html
 
 ### Custom Libraries
 
@@ -77,7 +78,8 @@ classdef Hello
 end
 x = Hello();
 x.greet()
-``` https://www.geeksforgeeks.org/object-oriented-programming-oops-in-matlab/
+``` 
+https://www.geeksforgeeks.org/object-oriented-programming-oops-in-matlab/
 
 ### Imperative 
 
