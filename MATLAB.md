@@ -115,7 +115,7 @@ If you have array A = [0,1,2] and you make B = A, at first MATLAB doesn't assign
 
 Although arrays must be in a contiguous block, cells can be in many different blocks. That's because the header also contains the details of it's construction.
 
-Because MATLAB has so many different memory types for numbers, it is more effectively able to allocate data than other programming languages. 
+Because MATLAB has so many different memory types for numbers, it is more effectively able to allocate data than other programming languages. https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html
 
 ### Direct memory access
 
@@ -146,3 +146,5 @@ https://en.wikipedia.org/wiki/MATLAB
 https://www.geeksforgeeks.org/object-oriented-programming-oops-in-matlab/
 
 https://www.mathworks.com/products/matlab/matlab-and-other-programming-languages.html
+
+https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html
