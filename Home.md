@@ -4,4 +4,4 @@
 
 [Racket](https://github.com/CS2613-FA2021/journal-entries-BraedenRuff/wiki/Racket)
 
-[Racket](https://github.com/CS2613-FA2021/journal-entries-BraedenRuff/wiki/MATLAB)
+[MATLAB](https://github.com/CS2613-FA2021/journal-entries-BraedenRuff/wiki/MATLAB)
